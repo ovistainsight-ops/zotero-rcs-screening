@@ -1,0 +1,5 @@
+streamlit
+pyzotero
+pandas
+altair
+PyPDF2
