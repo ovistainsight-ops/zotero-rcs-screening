@@ -131,7 +131,7 @@ if not connected:
     c1, c2 = st.columns(2)
     with c1:
         library_type = st.selectbox("Library Type", ["user", "group"])
-        library_id   = st.text_input("Library ID", placeholder="e.g. 3674352")
+        library_id   = st.text_input("Library ID", placeholder="e.g. 123456")
     with c2:
         api_key = st.text_input("API Key", type="password", placeholder="Paste your key here")
         st.caption("Find both at zotero.org/settings/security")
